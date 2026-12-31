@@ -17,7 +17,7 @@ NX=/opt/devkitpro/libnx32
 [ -f "$RUNTIME_DIR/runtime.mk" ] || { echo "build.sh: no android32 at $RUNTIME_DIR" >&2; exit 1; }
 [ -f "$PORTLIBS/lib/libEGL.a" ] || { echo "build.sh: no mesa32 portlibs at $PORTLIBS" >&2; exit 1; }
 
-exec docker run --rm --platform linux/amd64 \
+exec docker run --rm --pull=never --network=none --platform linux/amd64 \
   -v "$HERE:/work" \
   -v "$RUNTIME_DIR:/runtime:ro" \
   -v "$PORTLIBS:/work/portlibs32:ro" \

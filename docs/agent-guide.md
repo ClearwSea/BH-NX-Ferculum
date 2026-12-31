@@ -1,5 +1,7 @@
 # Agent 使用说明：NS 构建、接入与游玩验证
 
+v0.2.0 优先按[复现流程](reproduce.md)操作。先区分框架、原生库、完整封装及实机验证。客户端生成只需要指定原始 APK 及公开工具。实际运行另需资源、运行数据与后端。
+
 [中文](agent-guide.md) · [English](agent-guide.en.md)
 
 **本文版本日期：2026/11/10。本文可能落后于项目实际情况。** 执行前必须严格比对当前仓库、所选提交、Release 说明、配置示例和实际文件结构，尤其是支持平台、输入要求、工具路径、命令参数与存档兼容条件。发现差异时，以核实后的项目实际情况为依据，及时提醒用户哪些说明已经过时、接下来如何调整；无法确认时明确说明未确认项，不把本文当作永久有效的命令清单。无法联网核对时，也要说明目前只能依据本地版本判断。
@@ -133,6 +135,8 @@ python3 tools/generate_boot_ui_font.py --font /actual/path/to/font.ttf
   game.apk
   libmain.so / libulua.so / libunity.so / libil2cpp.so
   libAkSoundEngine.so / libAVProLocal.so
+  server.txt
+  python/numpy/
   python/stdlib/
   python/runtime/
   server-stage3/nx_boot_profile.py
@@ -141,7 +145,7 @@ python3 tools/generate_boot_ui_font.py --font /actual/path/to/font.ttf
   server-stage3/data/
 ```
 
-特别检查模板残留的路径：本文编写时 `nx_boot_profile.py` 的 `PYTHON_ROOT` 指向探针目录，而非上述 standalone Python 目录。接入时统一实际路径，不直接照搬模板常量。还需核对客户端返回的地址/端口与桥接配置。
+standalone 构建由 local_server.c 在初始化时指定 PYTHON_ROOT。根目录 server.txt 首项为 local，缺失会禁用通信。对应 HTTP 21118、游戏 21119。首次资源安装成功后可能先回 HOME，再次启动并核对后端 ready。
 
 ## 5. 资源清单与主程序
 
@@ -150,10 +154,10 @@ python3 tools/generate_boot_ui_font.py --font /actual/path/to/font.ttf
 在仓库根目录使用以下命令示例，先替换所有占位符：
 
 ```sh
-python3 tools/resources/prepare_manifest.py --romfs <romfs> --header <new-header> --seed server-stage3/data/account.json
+python3 tools/resources/prepare_manifest.py --local --romfs <romfs> --header <new-header>
 ```
 
-不提供初始存档则省略 `--seed`。`manifest.tsv`、`package.id` 和新头文件必须尚不存在，头文件放在 payload 外。将生成头文件用于 `poc/m3_boot/source/package_identity.h`，再编译；载荷改变后同步重新生成三者，不能继续沿用旧资源身份。
+本地模式自动保护已知用户数据，额外种子可用 --seed。输出文件必须尚不存在。将新头文件复制到 poc/m3_boot/source/package_identity.h 后重新编译并核对身份。
 
 全部依赖、字库、后端和资源身份准备好后，在仓库根目录运行：
 

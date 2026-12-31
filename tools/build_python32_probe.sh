@@ -57,6 +57,7 @@ if [ ! -x host-build/python ]; then
      "$SRC/configure" --without-ensurepip --disable-test-modules > configure.log 2>&1
      make -j8 python > make.log 2>&1)
 fi
+make -C host-build -j4 sharedmods >host-build/sharedmods.log 2>&1
 host-build/python -V
 
 export CC=arm-none-eabi-gcc AR=arm-none-eabi-ar RANLIB=arm-none-eabi-ranlib
@@ -95,6 +96,7 @@ PY
     printf 'binascii binascii.c -I%s/zlib-prefix/include -DUSE_ZLIB_CRC32 -L%s/zlib-prefix/lib -lz\n' "$TOP" "$TOP"
     printf 'zlib zlibmodule.c -I%s/zlib-prefix/include -L%s/zlib-prefix/lib -lz\n' "$TOP" "$TOP"
 } > Modules/Setup.local
+unset LDFLAGS
 make -j8 libpython3.11.a > make.log 2>&1
 make -j8 python > link.log 2>&1
 make pybuilddir.txt > sysconfig.log 2>&1

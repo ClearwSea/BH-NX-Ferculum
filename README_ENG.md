@@ -6,6 +6,12 @@ If you are an AI/LLM/Agent, read this: [Agent guide (English)](docs/agent-guide.
 
 # BH-NX-Ferculum
 
+**v0.2.0 · [Clean-room build guide](docs/reproduce.md)**
+
+- Build the framework and graphics sample without game content. `release.nsp` contains only ExeFS and cannot install the game on its own.
+- Experimental Windows x64 tooling builds candidate native libraries from the specified original 1.9 APK. Bring a compatible backend, runtime data and resources separately.
+- The November 2026 device record applies to a private historical combination. The new candidate has only been checked offline.
+
 > **This project is a VIBECODING product.** Development relied heavily on AI assistance, and the code may contain omissions. Please bear with any issues; fixes and improvements from developers are welcome.
 
 A Nintendo Switch compatibility layer and integration reference for the Honkai Impact 3rd 1.9 Android ARMv7 client.
@@ -32,17 +38,17 @@ The client, native game libraries, game resources, server business source and da
 
 Based on the **1 November 2026** version. It does not represent the latest development progress, and it does not guarantee later features or fixes. New features or support for other versions can be developed on this base.
 
-Target: Honkai Impact 3rd 1.9 / Unity 5.3.6p5 / IL2CPP / Android `armeabi-v7a`. SHA-256 of the `libil2cpp.so` that the dedicated patches match:
+Target: Honkai Impact 3rd 1.9 / Unity 5.3.6p5 / IL2CPP / Android `armeabi-v7a`. SHA-256 of the `libil2cpp.so` produced by the experimental recipe:
 
 ```text
-3c47c6774dcceee5d54b4cdcc6c2d4eb3f0da87cbbf8d0b0ee08a5729023b867
+ef5c43e01bfe2458d6567c99d3433fe3df6e8ac55a39fe1e3f00e22ef97dd2d8
 ```
 
 Patches are bound to a specific binary layout. Other builds with the same version number need their addresses and instruction signatures checked again. The server must implement the hosting interface. Runtime conditions: [features and integration requirements](docs/status.md).
 
-### Tested devices
+### Historical device test (private build, 2026-11-01)
 
-The following devices were actually tested by the maintainer and are listed for reference; unlisted environments are not guaranteed to behave the same.
+The historical library (`3c47c677…`) included a test damage multiplier. See the [client guide](docs/reproduce.md) for version differences. This table describes only the old test environment.
 
 | Device | System environment |
 | --- | --- |

@@ -1,14 +1,14 @@
 [
   {
     "path": ".gitattributes",
-    "bytes": 70,
-    "sha256": "5f5921353b7656ca101803fb727cda3b17f39a1c41f3d14878f8b98b4c1b4da0",
+    "bytes": 131,
+    "sha256": "a68153acce28c31109a539ae5be0e6ff2fea5f23355041108b0795600ec6c495",
     "origin": "project configuration"
   },
   {
     "path": ".gitignore",
-    "bytes": 395,
-    "sha256": "19dcea2828ec1f374ea6173a962382e16b8d324ed9fcec7f628c3f20c9b55e34",
+    "bytes": 457,
+    "sha256": "df99f319baa5dd0aa228af1af53a279018179d7cb06ff3f424c18e35cd9cae78",
     "origin": "project configuration"
   },
   {
@@ -16,54 +16,6 @@
     "bytes": 1385,
     "sha256": "11a380754f064e0b8228a1d52c5e8ee576fe3423b1cc5582725c5a53d38296f1",
     "origin": "project documentation and licensing"
-  },
-  {
-    "path": "docs/build.md",
-    "bytes": 2132,
-    "sha256": "8eb23159928431960850a8bf6922c022a5aa1cf999ad4d67eda10dede48cbc68",
-    "origin": "project documentation and licensing"
-  },
-  {
-    "path": "docs/developer-guide.md",
-    "bytes": 5859,
-    "sha256": "b8ea1ef20d9cd9ff1bfe9eb51e05a6bd3e207df8797652533e4cd21fdfbf9c76",
-    "origin": "project documentation and licensing"
-  },
-  {
-    "path": "docs/integration.md",
-    "bytes": 1651,
-    "sha256": "c710483622af078aba91c9f2980914c45388e8b2316c435f2f4be30299772d39",
-    "origin": "project documentation and licensing"
-  },
-  {
-    "path": "docs/status.md",
-    "bytes": 1505,
-    "sha256": "0232e3625ee78ca6a55ec1472fe47a69cf89f98e381216a3308eaf47eb57ce72",
-    "origin": "project documentation and licensing"
-  },
-  {
-    "path": "examples/minimal-app/build.sh",
-    "bytes": 1537,
-    "sha256": "3b8ea9b0e10eeea31f552fdfe7499ec133cc76db6991fed9d83b747b27f40b60",
-    "origin": "AArch32 graphics example"
-  },
-  {
-    "path": "examples/minimal-app/Makefile",
-    "bytes": 670,
-    "sha256": "2efa0ceafca42f15160eade22f689c937c3b8904c4da7c7c4f86d0449281be7e",
-    "origin": "AArch32 graphics example"
-  },
-  {
-    "path": "examples/minimal-app/source/main.c",
-    "bytes": 4188,
-    "sha256": "59b3c0adcf079f6d585f78b7b7a4d0adf367667d2a6795ee08221173c73560f3",
-    "origin": "AArch32 graphics example"
-  },
-  {
-    "path": "examples/minimal-app/source/port_config.h",
-    "bytes": 448,
-    "sha256": "2cf74ff54ffacc652eefd986f39b460146ab6a6cdea4db71c3a525f9f4c9f7a0",
-    "origin": "AArch32 graphics example"
   },
   {
     "path": "LICENSE",
@@ -96,22 +48,16 @@
     "origin": "project configuration"
   },
   {
-    "path": "LICENSES/FFmpeg-components.md",
-    "bytes": 4376,
-    "sha256": "cb48bf09a11f5fb576cddb0431c8f5ed0a60157a9ec942adffc13907cbe083f2",
-    "origin": "project documentation and licensing"
-  },
-  {
     "path": "LICENSES/FFmpeg-LGPL-2.1.txt",
     "bytes": 26526,
     "sha256": "b634ab5640e258563c536e658cad87080553df6f34f62269a21d554844e58bfe",
     "origin": "project configuration"
   },
   {
-    "path": "LICENSES/libnx32.txt",
-    "bytes": 731,
-    "sha256": "5b6675f85016009624d29c9222201d3c0fc6a2d5c59253367f27d3e15011cdb2",
-    "origin": "project configuration"
+    "path": "LICENSES/FFmpeg-components.md",
+    "bytes": 4376,
+    "sha256": "cb48bf09a11f5fb576cddb0431c8f5ed0a60157a9ec942adffc13907cbe083f2",
+    "origin": "project documentation and licensing"
   },
   {
     "path": "LICENSES/NumPy-bundled.txt",
@@ -132,22 +78,124 @@
     "origin": "project documentation and licensing"
   },
   {
+    "path": "LICENSES/libnx32.txt",
+    "bytes": 731,
+    "sha256": "5b6675f85016009624d29c9222201d3c0fc6a2d5c59253367f27d3e15011cdb2",
+    "origin": "project configuration"
+  },
+  {
     "path": "LICENSES/zlib.txt",
     "bytes": 1002,
     "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
     "origin": "project configuration"
   },
   {
+    "path": "README.md",
+    "bytes": 5576,
+    "sha256": "6d6ed44ffeaa64bce52c539be720a396455f4bf9e57d24c560ec0ac40b53e047",
+    "origin": "project documentation and licensing"
+  },
+  {
+    "path": "README_ENG.md",
+    "bytes": 6784,
+    "sha256": "1c5780a218081489560ba302adf2f8d50a661b7e27b6bb40694f9b45252853f4",
+    "origin": "ClearwSea project documentation"
+  },
+  {
+    "path": "THIRD_PARTY_NOTICES.md",
+    "bytes": 1365,
+    "sha256": "1e9b13bb5f4fa3adf65ab750bc2e48c99a2ced5f370b01c741aee2c512e8b271",
+    "origin": "project documentation and licensing"
+  },
+  {
+    "path": "docs/agent-guide.en.md",
+    "bytes": 21407,
+    "sha256": "8e65e2de3c25a2ae7e0830661038e3ccd18cefde1829f94db7fc90e4944ac1fa",
+    "origin": "ClearwSea project documentation"
+  },
+  {
+    "path": "docs/agent-guide.md",
+    "bytes": 18890,
+    "sha256": "9f7e76a0f331697b894ea0e7248ed4b1d98cfaef52de99228723ca208806c553",
+    "origin": "ClearwSea project documentation"
+  },
+  {
+    "path": "docs/build.md",
+    "bytes": 2418,
+    "sha256": "dbed16350cda45ea275face1fdac46c03531946c13e2961a1008c04f0f1da7ff",
+    "origin": "project documentation and licensing"
+  },
+  {
+    "path": "docs/developer-guide.md",
+    "bytes": 6240,
+    "sha256": "3ae91147bc7c378d7fb0b9e69b6fb5d6cf5a17f71464d4a39299dce760e5d0e5",
+    "origin": "project documentation and licensing"
+  },
+  {
+    "path": "docs/integration.md",
+    "bytes": 4618,
+    "sha256": "cedf8aeaf7e943339cf2fd5a3ccabad31a212f1c45bc13bdaf81d8bc6e7a8ee2",
+    "origin": "project documentation and licensing"
+  },
+  {
+    "path": "docs/reproduce.md",
+    "bytes": 8338,
+    "sha256": "3e48846aff2aa77b13f2c672dee0f768a56cf0a0407a7cde4834324dbe347526",
+    "origin": "ClearwSea project documentation"
+  },
+  {
+    "path": "docs/status.md",
+    "bytes": 1836,
+    "sha256": "9454ce460f60dce54c68fcc9d23509a2d3d269041bca3b4ed358e64dc0f1f4f2",
+    "origin": "project documentation and licensing"
+  },
+  {
+    "path": "examples/minimal-app/Makefile",
+    "bytes": 670,
+    "sha256": "2efa0ceafca42f15160eade22f689c937c3b8904c4da7c7c4f86d0449281be7e",
+    "origin": "AArch32 graphics example"
+  },
+  {
+    "path": "examples/minimal-app/build.sh",
+    "bytes": 1536,
+    "sha256": "de64f151b25e4eb941fd5b2d39d701c5d132e608f07dfe841d5761c1c3236e14",
+    "origin": "AArch32 graphics example"
+  },
+  {
+    "path": "examples/minimal-app/source/main.c",
+    "bytes": 4188,
+    "sha256": "59b3c0adcf079f6d585f78b7b7a4d0adf367667d2a6795ee08221173c73560f3",
+    "origin": "AArch32 graphics example"
+  },
+  {
+    "path": "examples/minimal-app/source/port_config.h",
+    "bytes": 448,
+    "sha256": "2cf74ff54ffacc652eefd986f39b460146ab6a6cdea4db71c3a525f9f4c9f7a0",
+    "origin": "AArch32 graphics example"
+  },
+  {
     "path": "manifests/dependencies.lock.json",
-    "bytes": 2167,
-    "sha256": "6626cb4f7d1377473ce54701f59c877b16a70352b5d348bbca78083b50301d1c",
+    "bytes": 2793,
+    "sha256": "873b762c79c176244cf65159fa71629bc4f1a9ead0b5f903624c6b14df4f5cbc",
     "origin": "pinned dependency metadata"
   },
   {
     "path": "manifests/provenance.md",
-    "bytes": 319,
-    "sha256": "d483888740856b7d1fea8623f9a3dbb7ca73ad0f121c9f3941551f6b32427c6a",
+    "bytes": 1283,
+    "sha256": "4f2167194bcfa468035b6f8357383596d0c1e0407148af8d27178695da867b1b",
     "origin": "project documentation and licensing"
+  },
+  {
+    "path": "manifests/source-urls.json",
+    "bytes": 931,
+    "sha256": "da1f84ab93dbf0eb33f8b716d3072ca6cbea407f3ea368d02a10936c6425fe3c",
+    "origin": "ClearwSea project tooling"
+  },
+  {
+    "path": "manifests/sources.sha256",
+    "bytes": 669,
+    "sha256": "36760971c6e7e3c78264eac591ec21038900b65ae8487f5ff41db02794ccf7c1",
+    "origin": "ClearwSea project tooling"
   },
   {
     "path": "poc/m3_boot/Makefile",
@@ -571,8 +619,8 @@
   },
   {
     "path": "poc/python32_probe/numpy-python",
-    "bytes": 213,
-    "sha256": "32b22d16b9a74f91758da60a7f2791170563c648f0ad14553c82dc22d3b98745",
+    "bytes": 271,
+    "sha256": "32daaf5bc040e34fa04400bdd79c2c4a1951d4ad869c7c2555f51070728f8735",
     "origin": "BH-NX-Ferculum build and integration support"
   },
   {
@@ -588,9 +636,9 @@
     "origin": "BH-NX-Ferculum build and integration support"
   },
   {
-    "path": "README.md",
-    "bytes": 4607,
-    "sha256": "c805e6de8bd61d52f3e4e999d0f3430e124178c36bab9ae25fc5ae45f17ffed7",
+    "path": "references/bh3-1.9/python-server-host/README.md",
+    "bytes": 2098,
+    "sha256": "15c9c8d54d51d2927a3a894f67f16eb8886d1d96d64c1453151ac359d033a296",
     "origin": "project documentation and licensing"
   },
   {
@@ -613,15 +661,21 @@
   },
   {
     "path": "references/bh3-1.9/python-server-host/nx_server.py",
-    "bytes": 2141,
-    "sha256": "11afe1356ff04a99dc3368c792d9bc1e32c8dc3171f529e9087c25048b19579d",
+    "bytes": 2366,
+    "sha256": "a8384d1900c6d52574b67215d18f660353d485bde407825370a18cdaa598b8f8",
     "origin": "Python backend integration template"
   },
   {
-    "path": "references/bh3-1.9/python-server-host/README.md",
-    "bytes": 1116,
-    "sha256": "6578f5c9e3e5727ee36286b578572a612161bdc41aaa0b72112e4553c350eb1e",
-    "origin": "project documentation and licensing"
+    "path": "tests/test_framework.py",
+    "bytes": 6352,
+    "sha256": "8d1ac49da79b77012f2013cc75aab5e5cf7dad99ac6720ea6a569250a638d00b",
+    "origin": "ClearwSea project tooling"
+  },
+  {
+    "path": "third_party/android32/LICENSE",
+    "bytes": 1331,
+    "sha256": "53ec03649d32691fb95d257dec39b8b11d824a73a5a9e66ac8074bd822d1eb5f",
+    "origin": "android32 build support (source tree)"
   },
   {
     "path": "third_party/android32/dcr32.ld",
@@ -633,12 +687,6 @@
     "path": "third_party/android32/dcr32.specs",
     "bytes": 189,
     "sha256": "f87c9218ac1d2037ebcd4a809e371c18ca724a87de88438d9faf5502db1dcf7a",
-    "origin": "android32 build support (source tree)"
-  },
-  {
-    "path": "third_party/android32/LICENSE",
-    "bytes": 1331,
-    "sha256": "53ec03649d32691fb95d257dec39b8b11d824a73a5a9e66ac8074bd822d1eb5f",
     "origin": "android32 build support (source tree)"
   },
   {
@@ -1224,45 +1272,177 @@
     "origin": "2026-11-01 compatibility source:android32/source/watchdog.h"
   },
   {
-    "path": "THIRD_PARTY_NOTICES.md",
-    "bytes": 1365,
-    "sha256": "1e9b13bb5f4fa3adf65ab750bc2e48c99a2ced5f370b01c741aee2c512e8b271",
-    "origin": "project documentation and licensing"
+    "path": "tools/build/bootstrap.sh",
+    "bytes": 2767,
+    "sha256": "ab9f3d59a3e4ce23810eb6518d32012d21e864822d5195b98823962ab3805500",
+    "origin": "ClearwSea project tooling"
+  },
+  {
+    "path": "tools/build/fetch_sources.py",
+    "bytes": 1566,
+    "sha256": "fe98389ef7f85a6b59f6f7bbf24d119aa0ed959fabd17b2480eec2b1d94415cb",
+    "origin": "ClearwSea project tooling"
   },
   {
     "path": "tools/build/release-original.sh",
-    "bytes": 1675,
-    "sha256": "125ac0b7293edb7b3e469309bd62b502d174cea00cdd75daa8ac910231e68d2a",
+    "bytes": 1738,
+    "sha256": "6911096754c8cfb3477e8c4ed35053804492d030ce19b02bad7aa71757e7f33c",
     "origin": "2026-11-01 compatibility source:build.sh"
   },
   {
     "path": "tools/build_python32_probe.sh",
-    "bytes": 5231,
-    "sha256": "3d2af891cd8656715ea642b0630b760ae27c98d7f2af818b6c1200c5ed6effcf",
+    "bytes": 5211,
+    "sha256": "e50a86f16e3832214e1c6b508c9aa27b6bc3833ec2dc3f0bfba01fb419bdf9f6",
+    "origin": "BH-NX-Ferculum build and integration support"
+  },
+  {
+    "path": "tools/client/build.py",
+    "bytes": 7985,
+    "sha256": "d11072cb95c95ea374efc01dbd0e9e72aa03a78913ec754decad603de1dedf80",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/recipe.json",
+    "bytes": 2760,
+    "sha256": "b5223535d3409efaccf5e949df613fb1c0305e7e6386d5086b359b1b6141feb3",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/stages/cg.py",
+    "bytes": 2126,
+    "sha256": "6b161ce250e81384c8220b18560a70a07c98d7bcde23fe464ff00476e2389894",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/stages/combat.py",
+    "bytes": 13777,
+    "sha256": "52545f363b28bf007114325ebb28a50606d37c8e0cfe3963b27fb3da5dd5619c",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/stages/dialog.py",
+    "bytes": 6801,
+    "sha256": "1f55a20f65bcac56ce2dac1ae80a14941d09d9a2c765e16ab494ad57f110a8cc",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/stages/item_guard.py",
+    "bytes": 2436,
+    "sha256": "bbd6b5b93f54f04084237d37f709460d9357182d4484f99d9bb101d5d19b37e5",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/stages/resources.py",
+    "bytes": 1186,
+    "sha256": "cd8c40d23ced713e6f605d64fb3340a94eb95ff70654368ca7b06d8ff5f507dc",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/stages/sprite_guard.py",
+    "bytes": 1773,
+    "sha256": "a2272accd9a85229c4653a85c58aa18c93d3966b901884bb3e3c3636015e944c",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/stages/ui.py",
+    "bytes": 4292,
+    "sha256": "088acef6665a07c97f44fd2d7dc6cdbb9b7ef8bb42fd4b91a41e3b1e59667e7b",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/stages/voice.py",
+    "bytes": 10843,
+    "sha256": "e26954448947a47eb1f9e52f89b586d7ccac35c0d5775476f1860b0987e51922",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/stages/voice_banks.py",
+    "bytes": 4411,
+    "sha256": "dbe2c161fb8c5c358e5de3f9d35d4d92d8bb27bb3a78ff9cfcc74e0f1f6233af",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/stages/voice_exit.py",
+    "bytes": 2117,
+    "sha256": "d21da2f36794bfb26fb7ae42733fd8e78f845163d8edbb26f9519309c70d35a2",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/stages/weather_guard.py",
+    "bytes": 1340,
+    "sha256": "8ffe99fa2ef1635f82c691ee35e5d2510d699e811f09f81dcd4b9b2c6a7c0374",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/support/analyze19.py",
+    "bytes": 2655,
+    "sha256": "71dd23c3999857ab88ccd294c4b9eb9b2d2e96bac82cc57dc7e26db7b15836e7",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/support/server19_arm_gacha_recharge.py",
+    "bytes": 9338,
+    "sha256": "6af036f4ab0be1b4ae449c175e5015a8f48840a1db2171c71c82462c74ab719a",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/support/server19_arm_native.py",
+    "bytes": 24816,
+    "sha256": "f9b76c2a4f658863aecf1dd6e25e04833b91ecbd188c031e3a24a76d6746b3cb",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/support/server19_arm_resources.c",
+    "bytes": 16116,
+    "sha256": "7b6a02731c5fe0c166bdb687815891854cae4dbc7c45d60ee94e552d48e31b15",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/support/server19_arm_resources.py",
+    "bytes": 24125,
+    "sha256": "fedaa55df74daca7dc8c0a986dc4d97a10710a3a644d8a1a12f688b1d2856b6f",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/support/server19_arm_story_presentation.py",
+    "bytes": 1009,
+    "sha256": "d47161506227cc25301fa936c9416748b6e1ffc1a957bdcd1adb5366c0d0fd84",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/support/server19_gacha_images.c",
+    "bytes": 4985,
+    "sha256": "72e9b14e4171f854ac8cb56df6d585cf52406bc4974d3cc8fd3122bcf8363a8d",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/client/support/server19_recharge_client.c",
+    "bytes": 2375,
+    "sha256": "55d5a2d4c8635fc353f11a64bb7fd2ea78bd896667c9cb78562027c471a6da70",
+    "origin": "ClearwSea NX and 1.9 maintenance tooling, adapted for the public recipe"
+  },
+  {
+    "path": "tools/ffmpeg32/LICENSE",
+    "bytes": 1063,
+    "sha256": "26f159ac8ac8d2f7ee17c8183966ff8dfbfdcfbc03028fc3941cf1966ffdd820",
     "origin": "BH-NX-Ferculum build and integration support"
   },
   {
     "path": "tools/ffmpeg32/build-target.sh",
-    "bytes": 521,
-    "sha256": "43c729acf6f7cf92c13df5fceca6ad26da4dc812243d0ccf6f11212a3816303a",
+    "bytes": 512,
+    "sha256": "3cb7c9a95d5d408f6b6a50ac48457611a29de2a69b5eeca50b95d23b738ccc80",
     "origin": "BH-NX-Ferculum build and integration support"
   },
   {
     "path": "tools/ffmpeg32/build.sh",
-    "bytes": 1552,
-    "sha256": "aa31f6e70467c57607d41c98f3a70d9aa6512c5738f0b38dbd3a3e8ea75cf6be",
+    "bytes": 1521,
+    "sha256": "74749aefa2c2cc34660df473f21c3b9db1684e865a7c9f7e11a108eba02e7aff",
     "origin": "BH-NX-Ferculum build and integration support"
   },
   {
     "path": "tools/ffmpeg32/build_ffmpeg32.sh",
     "bytes": 2799,
     "sha256": "10fe2d6821a28c96bf69d86ed2a20e16be8751da6f5c16b664e4ce7e29d679af",
-    "origin": "BH-NX-Ferculum build and integration support"
-  },
-  {
-    "path": "tools/ffmpeg32/LICENSE",
-    "bytes": 1063,
-    "sha256": "26f159ac8ac8d2f7ee17c8183966ff8dfbfdcfbc03028fc3941cf1966ffdd820",
     "origin": "BH-NX-Ferculum build and integration support"
   },
   {
@@ -1273,15 +1453,33 @@
   },
   {
     "path": "tools/packaging/build_standalone_nsp.py",
-    "bytes": 8742,
-    "sha256": "445c4ecab3a98b9872bafedc167ecced3e31605e4ca1f090ba0a758cf946c5d3",
+    "bytes": 12562,
+    "sha256": "1dde0f261a42f92d02a4684082cf996749574c9d44e5c42aa8942b75fe2f47a8",
     "origin": "BH-NX-Ferculum build and integration support"
   },
   {
+    "path": "tools/packaging/check_entry_flow.py",
+    "bytes": 9200,
+    "sha256": "3014f08bdcf7c4e07b9d04f56d5660d7e24525eef4819be3787355c46370e58d",
+    "origin": "ClearwSea project tooling"
+  },
+  {
+    "path": "tools/packaging/check_inputs.py",
+    "bytes": 7357,
+    "sha256": "743f7fe567aef81d1d5bbe0273c57ee20b2a75a94d85de4ab8899034d295dadb",
+    "origin": "ClearwSea project tooling"
+  },
+  {
     "path": "tools/packaging/check_shared_resource_entry.py",
-    "bytes": 2295,
-    "sha256": "d0e29da7d7949cb0425d6a95d0aa957a6087ebab54d70e9dd45b1e2ad2d9362a",
+    "bytes": 952,
+    "sha256": "fc7f8b3a2d98c72ea4b0ae38141ccbad4ba6cd5af12098ef220a99fba342bf7b",
     "origin": "BH-NX-Ferculum build and integration support"
+  },
+  {
+    "path": "tools/packaging/inspect_exefs.py",
+    "bytes": 10814,
+    "sha256": "8b2dd6ec5b86638ca75462f0988ffb9c16aaab90ca67407d5f4452dd44245fd3",
+    "origin": "ClearwSea project tooling"
   },
   {
     "path": "tools/packaging/prepare_gamecard_entry.py",
@@ -1297,8 +1495,8 @@
   },
   {
     "path": "tools/resources/prepare_manifest.py",
-    "bytes": 1954,
-    "sha256": "916a2c8079c9722d3feee86fbd38d86e469322c36004708616bb813312f98e50",
+    "bytes": 1980,
+    "sha256": "04f979d2eb9e8fc89dd81b2c537fa4d16b99c1a435b4134b7fc2b7566b8dfa20",
     "origin": "BH-NX-Ferculum build and integration support"
   },
   {

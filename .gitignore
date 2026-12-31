@@ -23,3 +23,10 @@ __pycache__/
 
 # Generated from a user-provided font.
 /poc/m3_boot/source/boot_ui_font.h
+*.so
+*.whl
+*.nro
+*.xci
+*.pyz
+/tools/ffmpeg32/ffmpeg-*/
+/tools/ffmpeg32/ffmpeg-*.tar.xz

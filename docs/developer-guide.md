@@ -1,5 +1,7 @@
 # 开发接入指南
 
+推荐按[从干净目录构建](reproduce.md)依次执行。`tools/build/bootstrap.sh` 统一生成 ARM32 前缀和最小示例，以下分项说明供手动构建与排错参考。`release.nsp` 仅为 ExeFS 容器。
+
 ## 构建工作区
 
 ```text
@@ -63,6 +65,8 @@ python3 tools/generate_boot_ui_font.py --font /path/to/font.ttf
   game.apk
   libmain.so / libulua.so / libunity.so / libil2cpp.so
   libAkSoundEngine.so / libAVProLocal.so
+  server.txt              local，HTTP 21118，游戏 21119
+  python/numpy/           NumPy Python 模块
   python/stdlib/          Python 标准库
   python/runtime/         接收者的运行依赖
   server-stage3/          nx_boot_profile.py、nx_server.py、nx_backend.py
@@ -78,10 +82,10 @@ python3 tools/generate_boot_ui_font.py --font /path/to/font.ttf
 将自行准备的内容放到 `<romfs>/payload/`，输出清单前确定哪些文件属于只在缺失时初始化的 S 类数据。已有数据目录由使用者保管。
 
 ```sh
-python3 tools/resources/prepare_manifest.py --romfs <romfs> --header <new-header> --seed server-stage3/data/account.json
+python3 tools/resources/prepare_manifest.py --local --romfs <romfs> --header <new-header>
 ```
 
-不需要初始化数据时省略 `--seed`。输出文件必须不存在；新头文件放在载荷目录之外。将其用于 `poc/m3_boot/source/package_identity.h`，再编译主程序。修改资源后应重新生成清单及头文件。
+本地模式自动保护五种已知用户文件。其他种子文件用 --seed 逐项列出。输出文件必须不存在；新头文件放在载荷目录之外。将其用于 `poc/m3_boot/source/package_identity.h`，再编译主程序。修改资源后应重新生成清单及头文件。
 
 ```sh
 export BH3_BUILD_ROOT=<build-root>
@@ -101,7 +105,7 @@ bash tools/build/release-original.sh
 <package-root>/tools/hactool/hactool          外部校验工具
 ```
 
-控制文件中的显示名称和身份需要与封装脚本检查一致，调整目标名称时同步修改对应检查。工具来源见 dependencies.lock.json 的 packaging_tools。所需 Python 版本为 3.12 或更新。
+控制文件中的显示名称和身份需要与封装脚本检查一致，调整目标名称时同步修改对应检查。工具来源见 dependencies.lock.json 的 packaging_tools。所需 Python 版本为 3.12 或更新，另安装 lz4 4.4.5。每次使用新封装目录，控制文件名称与程序 ID 必须对应。当前自动预检仅覆盖本地托管布局。
 
 ```sh
 python3 tools/packaging/build_standalone_nsp.py --root <package-root> --keys <external-keys> --title-id 01000C4015030000 --prepared-romfs <romfs>

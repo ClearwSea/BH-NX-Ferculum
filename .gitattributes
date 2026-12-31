@@ -1,2 +1,4 @@
 # Preserve the source bytes recorded in manifests/files.json.
 * -text
+*.sh text eol=lf
+poc/python32_probe/numpy-python text eol=lf

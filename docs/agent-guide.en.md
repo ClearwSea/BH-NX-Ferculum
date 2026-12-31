@@ -1,5 +1,7 @@
 # Agent guide: NS building, integration, and gameplay validation
 
+For v0.2.0 follow the [reproduction guide](reproduce.md) first. Distinguish platform build, native client preparation, full packaging and device tests. Native generation uses the pinned APK and public tools. Runtime resources and backend remain external.
+
 [中文](agent-guide.md) · [English](agent-guide.en.md)
 
 **Document version date: 2026/11/10. This guide may lag behind the actual project.** Before acting, carefully compare it with the current repository, selected commit, release notes, configuration examples, and actual file layout—especially supported platforms, required inputs, tool paths, command arguments, and save compatibility. When they differ, follow the verified project state and promptly tell the user which instructions are outdated and how you will adjust. Explicitly identify anything you cannot confirm. Do not treat this guide as a permanently valid command list. If you cannot check online, explain that your conclusions are limited to the local version.
@@ -133,6 +135,8 @@ The default standalone layout is illustrated below; actual paths follow `port_co
   game.apk
   libmain.so / libulua.so / libunity.so / libil2cpp.so
   libAkSoundEngine.so / libAVProLocal.so
+  server.txt
+  python/numpy/
   python/stdlib/
   python/runtime/
   server-stage3/nx_boot_profile.py
@@ -141,7 +145,7 @@ The default standalone layout is illustrated below; actual paths follow `port_co
   server-stage3/data/
 ```
 
-Check template path remnants carefully: at this guide's date, `PYTHON_ROOT` in `nx_boot_profile.py` points to a probe directory rather than the standalone Python directory above. Align actual paths instead of blindly copying constants. Also check returned client addresses/ports against bridge configuration.
+The standalone host sets PYTHON_ROOT in local_server.c. Put local in server.txt at the payload root for HTTP 21118 and game 21119. Missing configuration disables transport. Resource installation can return to HOME on first launch. Relaunch and verify backend readiness.
 
 ## 5. Resource manifest and main program
 
@@ -150,10 +154,10 @@ Arrange resources, backend code, and necessary initialization data in an externa
 From the repository root, use this command template after substituting all placeholders:
 
 ```sh
-python3 tools/resources/prepare_manifest.py --romfs <romfs> --header <new-header> --seed server-stage3/data/account.json
+python3 tools/resources/prepare_manifest.py --local --romfs <romfs> --header <new-header>
 ```
 
-Omit `--seed` if no initial save is included. `manifest.tsv`, `package.id`, and the new header must not already exist; put the header outside payload. Use the generated header as `poc/m3_boot/source/package_identity.h` before compiling. Regenerate all three after payload changes rather than retaining an old resource identity.
+Local mode protects known user data. Use --seed for additional seed files. Use new output paths, copy the header to poc/m3_boot/source/package_identity.h, rebuild, and verify its identity.
 
 Once dependencies, font header, backend, and resource identity are ready, run from the repository root:
 

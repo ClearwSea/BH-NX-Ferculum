@@ -1,0 +1,74 @@
+{
+  "apk": "672c3eadd1300accb265f09dfce52f05965b15e4b1a8d54114913f3f4f87d5be",
+  "members": {
+    "lib/armeabi-v7a/libil2cpp.so": "32e27ed130ed3a2a8c23d81c6a043510ae6cd99bd34b4bea4da1d71abae6c7a6",
+    "lib/x86/libil2cpp.so": "dc8365244e56a9de670b326d40510cab688d6876107e6a9151372917963ada7d",
+    "assets/bin/Data/Managed/Metadata/global-metadata.dat": "078e04275a2ce76a43fb3d5f1d803662f2a94881f571972fa03971f6fe54da8f"
+  },
+  "zig": "3a0ed1e8799a2f8ce2a6e6290a9ff22e6906f8227865911fb7ddedc3cc14cb0c",
+  "capstone": "732cedbbb56d42e723f14d7af6387f1454194a820b4b96b56d1e53f865ef85d0",
+  "steps": [
+    {
+      "stage": "resources",
+      "script": "resources.py",
+      "sha256": "b99a13f7fa28c46cc7a06b1009871957f5b4c27a373a42182418f31012abcf6e"
+    },
+    {
+      "stage": "dialog",
+      "script": "dialog.py",
+      "sha256": "ed7ed6de71aa2cd3422dac4be00d82a225501a728860528916c1808b4bb8fe91"
+    },
+    {
+      "stage": "combat",
+      "script": "combat.py",
+      "sha256": "5e6382c54b498ea41de8221a52a11ea2f8479aa9e27e95ef5e77dc90ae30f6e6"
+    },
+    {
+      "stage": "ui",
+      "script": "ui.py",
+      "sha256": "bb253cde28e9f2b827078a6de7e3e5a408236b52c092b4d2957ed58864bd21c3"
+    },
+    {
+      "stage": "weather-guard",
+      "script": "weather_guard.py",
+      "sha256": "0d50fec9b7b9bb792b1575d3fd713350ee74b86e41919a2a1719c27eece1aace"
+    },
+    {
+      "stage": "voice",
+      "script": "voice.py",
+      "sha256": "2ffb1b015cde4b9738d2bddb1e256e89a2ed31ebae217746e7529fbd83358d5d"
+    },
+    {
+      "stage": "voice-exit",
+      "script": "voice_exit.py",
+      "sha256": "f762c701b894614b3a96821670ffa26d177b46e63a10ef90d4300c6d93d12c9a"
+    },
+    {
+      "stage": "cg",
+      "script": "cg.py",
+      "sha256": "fc518eb3e01eeeec49b3705bcce8413de7cd504c36b34c3ff980682a6e838a71"
+    },
+    {
+      "stage": "voice-banks",
+      "script": "voice_banks.py",
+      "sha256": "a3a1d8dc266363d6adf69e248623fe21629395546d49524a96681ad60eff831c"
+    },
+    {
+      "stage": "item-guard",
+      "script": "item_guard.py",
+      "sha256": "d8d29d5ea7d682e806f4b740dff998966044b37df85f09fc91109c4d9863cb53"
+    },
+    {
+      "stage": "sprite-guard",
+      "script": "sprite_guard.py",
+      "sha256": "ef5c43e01bfe2458d6567c99d3433fe3df6e8ac55a39fe1e3f00e22ef97dd2d8"
+    }
+  ],
+  "libraries": {
+    "libAkSoundEngine.so": "401c42c99e280e02c5800dc7ea6b02284567476be967087561c0993c56d8b4a9",
+    "libAVProLocal.so": "9b708e4b15a472421fa764f81d5f593b3ad8ebd38721c6cb358281655d92c3c3",
+    "libmain.so": "d2f7b78a83b5e0c89be03f979e3a04db595a4a05d1378b594fbe016169b5612e",
+    "libulua.so": "7d43db06cf29ab6164678e53fba834a414c9d44340c4d7cb59b86b9b6be01c59",
+    "libunity.so": "603376c4c8cbad6df9f0fc90f7730573e2d4e84c71f20fd0662472ec5bcb53d8"
+  }
+}

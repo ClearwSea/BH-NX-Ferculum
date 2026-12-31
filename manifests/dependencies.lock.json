@@ -36,19 +36,17 @@
   "ffmpeg": {
     "version": "7.1.1",
     "source_tar_sha256": "733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1",
-    "build_sh_sha256": "e21fbd63136fabf9c1ae0387ace5837d912426f72a848d095a9718b980afa4d0",
+    "build_sh_sha256": "74749aefa2c2cc34660df473f21c3b9db1684e865a7c9f7e11a108eba02e7aff",
     "build_ffmpeg32_sh_sha256": "10fe2d6821a28c96bf69d86ed2a20e16be8751da6f5c16b664e4ce7e29d679af",
     "components": [
       "mov",
       "h264",
       "aac"
     ],
-    "abi": "ARM softfp, -fno-short-enums"
+    "abi": "ARM softfp, -fno-short-enums",
+    "upstream_build_sh_sha256": "e21fbd63136fabf9c1ae0387ace5837d912426f72a848d095a9718b980afa4d0",
+    "build_target_sh_sha256": "3cb7c9a95d5d408f6b6a50ac48457611a29de2a69b5eeca50b95d23b738ccc80"
   },
-  "runtime_patches": [
-    "patches/android32-so-program-headers.patch",
-    "patches/android32-crash-tail.patch"
-  ],
   "embedded_python_dependencies": "poc/python32_probe/dependencies.json",
   "packaging_tools": [
     {
@@ -61,5 +59,26 @@
       "url": "https://github.com/SciresM/hactool",
       "version": "1.4.0"
     }
-  ]
+  ],
+  "runtime_changes": [
+    {
+      "state": "already applied",
+      "file": "third_party/android32/source/so_util.h",
+      "sha256": "1f1409a921f817c64a8b0c778f65a1ed1c0e3c06ec67bdc9a8f5e3730b343668"
+    },
+    {
+      "state": "already applied",
+      "file": "third_party/android32/source/exc_handler.c",
+      "sha256": "3158764f103216eb162c2d5fe35879e68ae7c0daf94046754daba4a2bb534f76"
+    }
+  ],
+  "build_archives": [
+    "manifests/sources.sha256",
+    "manifests/source-urls.json"
+  ],
+  "client_recipe": "tools/client/recipe.json",
+  "offline_checks": {
+    "lz4": "4.4.5",
+    "unicorn": "2.1.4"
+  }
 }
